@@ -150,14 +150,15 @@
 
     <section id="mk11" aria-labelledby="mk11-heading">
       <h2 id="mk11-heading">Mortal Kombat 11</h2>
-      <p class="lede">Version 0.6.0, 30 August 2026. Steam version on Windows.</p>
+      <p class="lede">Version 0.7.0, 15 November 2026. Steam version on Windows.</p>
       <div class="work-grid">
 
         <article class="work-item">
-          <h3>MK11 Accessibility 0.6.0</h3>
+          <h3>MK11 Accessibility 0.7.0</h3>
           <p class="meta">Windows &middot; Steam &middot; Installer included</p>
-          <p>Mortal Kombat 11 has no screen reader support at all. This mod hooks the game's interface code and speaks the real text it is drawing, and it knows which item you are actually sitting on rather than guessing from the screen. This build makes reporting a problem a single keypress, and adds an updater so you do not have to come back here for the next version.</p>
-          <p><a href="files/MK11-Accessibility-0.6.0.zip" download>Download MK11 Accessibility 0.6.0 (.zip, 3.4 MB)</a></p>
+          <p>Mortal Kombat 11 has no screen reader support at all. This mod hooks the game's interface code and speaks the real text it is drawing, and it knows which item you are actually sitting on rather than guessing from the screen. This build adds audio description: a narrator describes every story cutscene, fatal blow and fatality, fitted around the dialogue.</p>
+          <p><a href="https://github.com/RealMaulpaul/gigasound-portfolio/releases/download/mk11-v0.7.0/MK11-Accessibility-0.7.0.zip">Download MK11 Accessibility 0.7.0 (.zip, 116 MB)</a></p>
+          <p>The download is large because it holds the narrator's voice. If you already have 0.6.0, you can run <strong>Check for Updates</strong> from the <code>MK11 Accessibility</code> folder in your Documents instead.</p>
         </article>
 
       </div>
@@ -180,12 +181,30 @@
       <p>Upgrading from an earlier version is the same process. Run <code>Install.bat</code> again and it will replace what is already there.</p>
       <p>Start the game with <code>MK11.exe</code>, not <code>MK11_DX12.exe</code>. That is a different build of the game and the mod will refuse to attach rather than risk breaking anything. If it worked you will hear "Mortal Kombat 11 accessibility loaded" a few seconds after the window appears.</p>
 
+      <h3>What is new in 0.7.0: audio description</h3>
+      <p>The mod now describes what happens on screen, in a narrator's voice, in the style of the descriptions Mortal Kombat 1 ships with. It covers:</p>
+      <ul class="links-list" role="list">
+        <li><strong>Every story cutscene</strong>, including the Aftermath expansion, the tower endings for the whole roster, and the opening of the Krypt. The descriptions fit into the gaps between the dialogue, so they never talk over the characters, and every one has been checked against a sighted fan's full written transcript of the story.</li>
+        <li><strong>Every fatal blow</strong>, for every fighter, guests included. It starts the moment the hit connects, so you hear nothing if it misses.</li>
+        <li><strong>Every fatality</strong>, including stage fatalities and friendships.</li>
+      </ul>
+      <p>Descriptions are on by default. Press <kbd>F5</kbd> to turn them off or on, <kbd>Shift</kbd>+<kbd>F5</kbd> to make them louder and <kbd>Ctrl</kbd>+<kbd>F5</kbd> to make them quieter. The game dips a little while the narrator speaks, as it does in Mortal Kombat 1. Brutalities, intros and victory poses are not described yet.</p>
+      <p>Also new:</p>
+      <ul class="links-list" role="list">
+        <li><strong>Cutscene subtitles are read aloud</strong> when subtitles are turned on in the game's options. <kbd>F3</kbd> turns this off or on.</li>
+        <li><strong>A crash is fixed.</strong> Some people had the game close by itself in the middle of a fight. That was the mod, and it is fixed.</li>
+        <li><strong>More screens read:</strong> Towers of Time message boxes, the rename and icon popup when you create a kustom variation, and the button grid when you edit a controls preset.</li>
+        <li><strong>Story mode no longer announces the next fight mid-cutscene</strong>, where it sounded like a choice. It waits for the cutscene to end.</li>
+        <li><strong>MK11Hook works alongside it.</strong> Keep this mod's <code>dinput8.dll</code> and copy only <code>MK11Hook.asi</code>, and its ini file if it has one, into <code>Binaries\Retail</code>. The mod loads it for you.</li>
+        <li><strong>The Microsoft Store and Game Pass version may now work</strong>, but nobody has tried it yet. If you have it, try it and press <kbd>F7</kbd> to send what happens either way.</li>
+      </ul>
+
       <h3>What is new in 0.6.0: reporting a problem is one key</h3>
       <p>Press <kbd>F7</kbd> at any time and the mod writes a single zip file into your Documents folder, in a folder called <code>MK11 Accessibility</code>. It holds every log, a snapshot of the screen you were on, and a summary of your setup. Send that file and there is nothing else to collect.</p>
       <p>Nothing has to be switched on first, no folder inside <code>Program Files</code> has to be found, and there is no longer a right and a wrong file to send. Your Windows account name is stripped out of everything in the zip before it is written.</p>
       <p>That same Documents folder now also holds <strong>Check for Updates</strong>. Run it and it tells you whether a newer version exists and offers to install it. It checks this site, and it refuses to install anything whose contents do not match what this page says they should be.</p>
       <p>One more thing, for anyone who tried the Microsoft Store or Game Pass copy and was told "mod loaded, but this game is not supported": that version still does not work, but the mod no longer gives up simply because the game's file has an unexpected name, and it now records enough about your copy to show exactly what differs. If you have that version, press <kbd>F7</kbd> and send the file.</p>
-      <p>How the menus read is unchanged in this version.</p>
+      <p>How the menus read was unchanged in 0.6.0.</p>
 
       <h3>What is new in 0.5.0: finding your way around the Krypt</h3>
       <p>The Krypt is not a menu. It is a three dimensional world you walk around in, so none of the menu reading applies to it, and until now there was nothing there at all. You could hear a chest once you were standing on it, but there was no way to find one. There is now a beacon that points you at the objects around you using sound.</p>
@@ -217,6 +236,9 @@
       <h3>Keys</h3>
       <p>These work only while the game window is in the foreground.</p>
       <ul class="links-list" role="list">
+        <li><strong>F5</strong>: turn audio description on and off. It starts on. Shift and F5 is louder, control and F5 is quieter.</li>
+        <li><strong>F3</strong>: turn the reading of cutscene subtitles on and off. It starts on, and only works when subtitles are on in the game's options.</li>
+        <li><strong>F7</strong>: save a complete bug report to the <code>MK11 Accessibility</code> folder in your Documents.</li>
         <li><strong>F11</strong>: turn the Krypt beacon on and off. It starts off.</li>
         <li><strong>F8</strong>: skip whatever the beacon is currently pointing at and move to the next one. Hold control and press F8 to forget everything you have skipped or reached and start over.</li>
         <li><strong>F9</strong>: write a snapshot of everything on screen to a text file next to the log. If a screen says nothing, pressing F9 while you are on it and sending that file is the single most useful thing you can do.</li>
@@ -232,6 +254,7 @@
         <li>Towers of Time: the portal map, the towers themselves, the konsumable screens, and the reward cards at the end of a run.</li>
         <li>The move list, with frame data, move descriptions and move properties.</li>
         <li>The end of a match: who won, how it ended, and what you earned.</li>
+        <li>Story cutscenes, fatal blows and fatalities, described aloud by a narrator, and cutscene subtitles when they are on.</li>
         <li>The Krypt: chests and rewards when you reach them, plus the beacon described above to help you find them.</li>
       </ul>
 
@@ -239,7 +262,7 @@
       <ul class="links-list" role="list">
         <li>Walls in the Krypt. The beacon points you at objects, but nothing yet tells you that you are about to walk into a wall, or which way a corridor runs, so you will still get stuck on scenery. This is the next thing being built.</li>
         <li>Knowing what a Krypt object is before you get to it. The beacon says "object", because the game does not label them in any way the mod can read yet.</li>
-        <li>Anything during an actual fight. You will not be told what your opponent is doing.</li>
+        <li>What your opponent is doing during a fight. Only fatal blows and fatalities are described.</li>
         <li>Online menus are covered less thoroughly than the rest. Playing online works, but expect the odd screen that says nothing.</li>
       </ul>
 

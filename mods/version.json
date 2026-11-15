@@ -1,11 +1,11 @@
 {
     "mk11":  {
-                 "version":  "0.6.0",
-                 "released":  "2026-08-30",
-                 "url":  "https://www.gigasoundproject.com/mods/files/MK11-Accessibility-0.6.0.zip",
-                 "sha256":  "10FE273B294EB14733070A1774C4CA6BE086C685F475ADC7C17F3F5CB672F626",
-                 "size":  3514267,
-                 "notes":  "One-key bug reports with F7, and an updater. Menu reading is unchanged."
+                 "version":  "0.7.0",
+                 "released":  "2026-11-15",
+                 "url":  "https://github.com/RealMaulpaul/gigasound-portfolio/releases/download/mk11-v0.7.0/MK11-Accessibility-0.7.0.zip",
+                 "sha256":  "E89A9CBCAD068D9B80F933DCF063E8514BF819419570E8815518B9370453ED9E",
+                 "size":  121993919,
+                 "notes":  "Audio description: story cutscenes, fatal blows and fatalities, in a narrator\u0027s voice. F5 toggles. Also cutscene subtitles (F3) and a crash fix."
              },
     "ij2":  {
                 "version":  "0.6.0",
