@@ -48,27 +48,28 @@
     <section id="intro" aria-labelledby="intro-heading">
       <h2 id="intro-heading">What these are</h2>
       <p class="lede">Big fighting games draw their menus as pictures. A screen reader sees nothing, which means a blind player cannot pick a character, set up a match, or get through a story chapter without sighted help. These mods hook into the game's own interface code and read the real text aloud, so the menus finally talk.</p>
-      <p>They speak through NVDA or JAWS when one is running, and fall back to the Windows voice when neither is. They are menu readers: they do not play the game for you, and they do not narrate the fight itself.</p>
+      <p>They speak through NVDA or JAWS when one is running, and fall back to the Windows voice when neither is. They are menu readers first: they do not play the game for you, and they do not narrate the fight itself. Both now also carry audio description for cutscenes, super moves and fatalities.</p>
       <p>Both mods load code into the game the same way modding frameworks do, so an antivirus may take an interest. Nothing is changed in the game's own files. They read text and nothing else, and both have been used online, ranked included, without trouble.</p>
     </section>
 
     <section id="injustice2" aria-labelledby="injustice2-heading">
       <h2 id="injustice2-heading">Injustice 2</h2>
-      <p class="lede">Version 0.6.0, 30 August 2026. Steam version on Windows.</p>
+      <p class="lede">Version 0.7.0, 11 December 2026. Steam version on Windows.</p>
       <div class="work-grid">
 
         <article class="work-item">
           <h3>Injustice 2 Accessibility, full package</h3>
           <p class="meta">Windows &middot; Steam &middot; Includes loader, launcher and installer</p>
-          <p>Start here if you have never installed the mod before. This is the complete package: the accessibility mod, the Reloaded II loader underneath it, the launcher and the installer. Install steps are below.</p>
-          <p><a href="files/Injustice2-Accessibility-0.6.0.zip" download>Download Injustice 2 Accessibility 0.6.0 (.zip, 2.7 MB)</a></p>
+          <p>Start here if you have never installed the mod before. This is the complete package: the accessibility mod, the Reloaded II loader underneath it, the launcher and the installer. This build adds audio description: a narrator describes the story cutscenes, the character endings and every super move. Install steps are below.</p>
+          <p><a href="https://github.com/RealMaulpaul/gigasound-portfolio/releases/download/ij2-v0.7.0/Injustice2-Accessibility-0.7.0.zip">Download Injustice 2 Accessibility 0.7.0 (.zip, 67 MB)</a></p>
+          <p>The download is large because it holds the narrator's voice.</p>
         </article>
 
         <article class="work-item">
           <h3>Already have it installed?</h3>
           <p class="meta">Windows &middot; Steam &middot; No separate update download</p>
-          <p>There is no longer a separate update package. Download the full package above, unzip it, and run <strong>Check for Updates</strong> inside it. It finds your install, replaces only what changed, and leaves the registry entry and the launcher alone, so you do not need to run the installer again or use administrator rights.</p>
-          <p>After you have run it once it lives in your Documents folder, in a folder called <code>Injustice 2 Accessibility</code>, next to any bug reports you write with <kbd>F11</kbd>. From then on that is the only thing you need to run to stay up to date.</p>
+          <p>There is no separate update package. If you have 0.6.0, close the game and run <strong>Check for Updates</strong> from the <code>Injustice 2 Accessibility</code> folder in your Documents. It downloads 0.7.0, checks it and copies it into place, which takes a few minutes because of the size. If you have an older build, download the full package above, unzip it, and run <strong>Check for Updates</strong> inside it.</p>
+          <p>Either way it finds your install and leaves the registry entry and the launcher alone, so you do not need to run the installer again or use administrator rights. After you have run it once it lives in your Documents folder, next to any bug reports you write with <kbd>F11</kbd>, and from then on that is the only thing you need to run to stay up to date.</p>
         </article>
 
       </div>
@@ -94,20 +95,34 @@
       <h3>Uninstalling</h3>
       <p>Open a command prompt in the <code>Binaries\Retail</code> folder and run <code>Injustice2_Installer.exe /uninstall</code> as administrator. It will say "Mod uninstalled. The game will now launch without the mod." The game then starts normally, and you can delete the mod files afterwards if you want them gone.</p>
 
-      <h3>What is new in 0.6.0: reporting a problem is one key</h3>
-      <p>Press <kbd>F11</kbd> at any time and the mod writes a single zip file into your Documents folder, in a folder called <code>Injustice 2 Accessibility</code>. It holds every log, the most recent screenshots and a summary of your setup. Nothing has to be switched on first and there is nothing else to collect. Your Windows account name is stripped out before the file is written.</p>
-      <p>The same folder holds <strong>Check for Updates</strong>, which replaces the separate update download. It also repairs one thing quietly: the package stores the location of your game in a settings file, and until now that file shipped pointing at the default Steam folder. If your Steam library is on another drive it was wrong, and the mod may never have loaded for you. Running Check for Updates once fixes it.</p>
-      <p>Two problems reported after the last release are <em>not</em> fixed here, and both are real: control customization does not read, and tutorial text reads inconsistently. Both are being worked on. If you hit either, F11 while it happens is exactly what is needed.</p>
-      <p>How the menus read is otherwise unchanged.</p>
-
-      <h3>What was new in the previous build</h3>
+      <h3>What is new in 0.7.0: audio description</h3>
+      <p>The mod now describes what happens on screen, in a narrator's voice, in the style of the descriptions Mortal Kombat 1 ships with. It covers:</p>
       <ul class="links-list" role="list">
-        <li>Move lists now carry the frame data. On a move you hear the name and position, a short note on what the move does, and then the numbers: move type, start up, active, recover, damage, block damage, block advantage, hit advantage and cancel. Columns the game leaves empty are skipped rather than read as "not applicable". Moves marked as ability moves, or as affected by strength or by an ability, say so. Section headings read their own name instead of repeating the move you were last on, and tagging a move with the Y button announces the new count, for example "tagged, 1 of 10".</li>
-        <li>Diagnostic logging is off unless you ask for it. Earlier builds wrote a detailed log the whole time you played, which grew to megabytes on a machine that was not chasing a bug. Press F10 when you want it.</li>
+        <li><strong>Every story cutscene</strong>, every chapter and both endings, plus the opening logos and the Multiverse introduction.</li>
+        <li><strong>The character endings</strong> you see after finishing an arcade ladder. You can also replay them from Customize, View Character Ending.</li>
+        <li><strong>Every character's super move.</strong> It starts the moment the super connects, so you hear nothing if it is blocked or misses.</li>
+      </ul>
+      <p>Descriptions are on by default. Press <kbd>F5</kbd> to turn them off or on, <kbd>Shift</kbd>+<kbd>F5</kbd> to make them louder and <kbd>Ctrl</kbd>+<kbd>F5</kbd> to make them quieter. The game dips a little while the narrator speaks, as it does in Mortal Kombat 1, and the game's slider in the Windows volume mixer moves the narrator along with the game. If you would rather the game did not dip, close the game and add the line <code>ducking=off</code> to <code>settings.ini</code> in the mod folder, creating the file if it is not there. Supers on some premier skins may play without a description, and intros and victory poses are not described yet.</p>
+      <p>Also new:</p>
+      <ul class="links-list" role="list">
+        <li><strong>The mod no longer goes silent when an overlay takes over.</strong> Earlier versions could load correctly and then say nothing for the whole session, most often when the Steam overlay or a recording program such as OBS was running. From the outside it looked as if the game had started without the mod. This version keeps speaking when that happens.</li>
+        <li><strong>Spoken subtitles.</strong> <kbd>F3</kbd> makes the mod read dialogue subtitles through your screen reader. It is off unless you switch it on, and for story cutscenes you also need to turn on Subtitles in the game's own options.</li>
+        <li><strong>Clash.</strong> You hear when a clash is available, when to place your wager, how much each side bet, and who won it.</li>
+        <li><strong>Control customization.</strong> The controller configuration screen now reads the presets, which action each row is for, the key or button assigned to it, and the toggles underneath. Before this it said only things like "1 of 16". This is new and has had little testing, so if it still reads wrong for you, press F11 while you are on it and send the file.</li>
+        <li><strong>Multiverse.</strong> The results screen after an event reads your scores and total. The tower panel reads the event's name, no longer carries requirements over from the previous event, and says which reward tiers you have earned. Leaderboard rows read as rank, name, level and score.</li>
+        <li><strong>Guilds.</strong> The guild home page with its sections and tabs, the create and edit form, and the activity log now read.</li>
+      </ul>
+
+      <h3>What was new in 0.6.0</h3>
+      <ul class="links-list" role="list">
+        <li>Reporting a problem is one key. Press <kbd>F11</kbd> at any time and the mod writes a single zip file into your Documents folder, in a folder called <code>Injustice 2 Accessibility</code>. It holds every log, the most recent screenshots and a summary of your setup, and your Windows account name is stripped out before the file is written.</li>
+        <li><strong>Check for Updates</strong> replaced the separate update download. It also repairs the stored location of your game, which used to ship pointing at the default Steam folder and was wrong for anyone with Steam on another drive.</li>
       </ul>
 
       <h3>Also in recent builds</h3>
       <ul class="links-list" role="list">
+        <li>Move lists now carry the frame data. On a move you hear the name and position, a short note on what the move does, and then the numbers: move type, start up, active, recover, damage, block damage, block advantage, hit advantage and cancel. Columns the game leaves empty are skipped rather than read as "not applicable". Moves marked as ability moves, or as affected by strength or by an ability, say so. Section headings read their own name instead of repeating the move you were last on, and tagging a move with the Y button announces the new count, for example "tagged, 1 of 10".</li>
+        <li>Diagnostic logging is off unless you ask for it. Earlier builds wrote a detailed log the whole time you played, which grew to megabytes on a machine that was not chasing a bug. Press F10 when you want it.</li>
         <li>Customization no longer bleeds text from screens you have already left.</li>
         <li>Gear numbers say which number is which, for example "loadout total strength 1200" against "this piece strength 40", and a change like plus 14 reads as "14 higher than equipped".</li>
         <li>Gear unlocked after a match is announced as it is revealed, rather than only after you press a button.</li>
@@ -121,7 +136,9 @@
       <p>All of these work only while the game window is in the foreground.</p>
       <ul class="links-list" role="list">
         <li><strong>F1</strong>: read the whole current screen. This is the catch-all. If a screen says nothing on its own, press F1.</li>
+        <li><strong>F3</strong>: turn spoken subtitles on or off. Off unless you switch it on.</li>
         <li><strong>F4</strong>: read details for whatever you are on. In a tutorial lesson it re-reads the full lesson text; on a piece of gear it reads the complete gear card with slot, character, stats, set bonus and ability; anywhere else it falls back to the whole screen.</li>
+        <li><strong>F5</strong>: turn audio description on or off. Shift and F5 makes the narrator louder, Control and F5 makes it quieter.</li>
         <li><strong>F6</strong>: take a screenshot into the mod folder, for reporting problems.</li>
         <li><strong>F7</strong>: repeat the control hints for this screen.</li>
         <li><strong>F8</strong>: repeat the last story mode branching choice.</li>
@@ -136,16 +153,17 @@
       <ul class="links-list" role="list">
         <li>The direction announced during story mode quick time events can be wrong.</li>
         <li>The character tutorial list, where you pick which tutorial to run, does not read well yet.</li>
-        <li>Control customization does not read. The list of options reads, but the screen where you actually reassign buttons does not tell the mod which entry you are on. Reported after the August release and being worked on.</li>
-        <li>Tutorial text can read inconsistently, particularly in the basic tutorial. Also reported after the August release.</li>
-        <li>Guild screens other than the join page, the sell popup for individual items, and some detail panels are not covered.</li>
+        <li>In controller configuration, the individual action rows are only reachable once you start editing a preset.</li>
+        <li>Tutorial text can read inconsistently, particularly in the basic tutorial.</li>
+        <li>The Multiverse objectives list, which opens with Y on the map, does not read.</li>
+        <li>Guild member names, the sell popup for individual items, and some detail panels are not covered.</li>
       </ul>
 
       <h3>About logging</h3>
-      <p>The mod keeps one small file, <code>AccessKit.log</code>, which records whether it loaded and what it hooked. That one is always written and stays small. The detailed diagnostic logs are off: they only start when you press F10, and they stop again on a second press or when you close the game. To report a problem you no longer need to collect anything by hand — press F11 and send the zip it writes. If you can, press F10 first and reproduce the problem before pressing F11, since the detailed log makes the report far more useful. If you are coming from an older build, the mod folder probably holds a large <code>AccessKit_dump.log</code> from back when logging ran all the time. Any file in that folder whose name starts with <code>AccessKit_</code> is safe to delete while the game is closed.</p>
+      <p>The mod keeps one small file, <code>AccessKit.log</code>, which records whether it loaded and what it hooked. That one is always written and stays small. The detailed diagnostic logs are off: they only start when you press F10, and they stop again on a second press or when you close the game. To report a problem you no longer need to collect anything by hand: press F11 and send the zip it writes. If you can, press F10 first and reproduce the problem before pressing F11, since the detailed log makes the report far more useful. If you are coming from an older build, the mod folder probably holds a large <code>AccessKit_dump.log</code> from back when logging ran all the time. Any file in that folder whose name starts with <code>AccessKit_</code> is safe to delete while the game is closed.</p>
 
       <h3>Credits</h3>
-      <p>The original Injustice 2 accessibility mod, the launcher and the installer are by Amethyst. This build extends that work with a lot of additional screen coverage. The loader underneath is <a href="https://github.com/Reloaded-Project/Reloaded-II" target="_blank" rel="noopener">Reloaded II</a> by Sewer56, and speech goes through the prism library.</p>
+      <p>The original Injustice 2 accessibility mod, the launcher and the installer are by Amethyst. This build extends that work with a lot of additional screen coverage and the audio description. The loader underneath is <a href="https://github.com/Reloaded-Project/Reloaded-II" target="_blank" rel="noopener">Reloaded II</a> by Sewer56, and speech goes through the prism library.</p>
     </section>
 
     <section id="mk11" aria-labelledby="mk11-heading">
@@ -275,7 +293,7 @@
       <p class="lede">Screens that say nothing are the useful bug reports, because they are the ones nobody has found yet.</p>
 
       <h3>Injustice 2 logs</h3>
-      <p>The mod writes its logs into its own folder, <code>Binaries\Retail\Reloaded-II\Mods\Injustice2.Accessibility</code>. Detailed logging is off by default; press F10 as soon as the game loads, go and do the thing that reads wrong, then send the files there whose names start with <code>AccessKit_</code>. If a file named <code>AccessKit.log</code> appears there, the mod loaded and any problem is with speech; if it does not, the mod never started, which usually means the .NET 9 Desktop Runtime is missing or the installer was not run as administrator. Some overlays can interfere too, so if nothing at all happens, try turning off the Steam overlay and any GPU recording overlays for Injustice 2. If the game stops speaking after an update, put back the files you set aside and you are exactly where you were before.</p>
+      <p>The mod writes its logs into its own folder, <code>Binaries\Retail\Reloaded-II\Mods\Injustice2.Accessibility</code>. Detailed logging is off by default; press F10 as soon as the game loads, go and do the thing that reads wrong, then press F11 and send the zip it writes into Documents, in the folder called <code>Injustice 2 Accessibility</code>. If a file named <code>AccessKit.log</code> appears there, the mod loaded and any problem is with speech; if it does not, the mod never started, which usually means the .NET 9 Desktop Runtime is missing or the installer was not run as administrator. Versions before 0.7.0 could also load and then stay silent when the Steam overlay or a recording program was running; 0.7.0 keeps speaking when that happens, so update first if the mod loads but says nothing.</p>
 
       <h3>Mortal Kombat 11 logs</h3>
       <p>There is a log inside your game folder at <code>Reloaded-II\Mods\MK11.Accessibility\MK11AccessKit.log</code>. It is plain text, and it records whether the mod attached and what it hooked. If the mod is silent, the first few lines usually say why. A second log next to it in <code>Binaries\Retail</code>, <code>MK11AccessKit_loader.log</code>, covers the earlier startup stage.</p>

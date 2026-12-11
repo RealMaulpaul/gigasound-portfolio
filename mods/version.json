@@ -8,11 +8,11 @@
                  "notes":  "Audio description: story cutscenes, fatal blows and fatalities, in a narrator\u0027s voice. F5 toggles. Also cutscene subtitles (F3) and a crash fix."
              },
     "ij2":  {
-                "version":  "0.6.0",
-                "released":  "2026-08-30",
-                "url":  "https://www.gigasoundproject.com/mods/files/Injustice2-Accessibility-0.6.0.zip",
-                "sha256":  "0611E49717DC4B0D2E2BB251EE673F3D6F90E60281E060426DBD6973B2D7568C",
-                "size":  2876698,
-                "notes":  "One-key bug reports with F11, and an updater. Menu reading is unchanged."
+                "version":  "0.7.0",
+                "released":  "2026-12-11",
+                "url":  "https://github.com/RealMaulpaul/gigasound-portfolio/releases/download/ij2-v0.7.0/Injustice2-Accessibility-0.7.0.zip",
+                "sha256":  "3A7F2005E865D81B3E2D415D4C9A21512093DAD5CCC12462E3DC5E0DC981A152",
+                "size":  70056030,
+                "notes":  "Audio description: story cutscenes, character endings and super moves, in a narrator\u0027s voice. F5 toggles. Also spoken subtitles (F3), clash, controller configuration, and a fix for the mod going silent under the Steam overlay."
             }
 }
