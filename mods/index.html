@@ -54,22 +54,22 @@
 
     <section id="injustice2" aria-labelledby="injustice2-heading">
       <h2 id="injustice2-heading">Injustice 2</h2>
-      <p class="lede">Version 0.7.0, 11 December 2026. Steam version on Windows.</p>
+      <p class="lede">Version 0.8.0, 20 December 2026. Steam version on Windows.</p>
       <div class="work-grid">
 
         <article class="work-item">
-          <h3>Injustice 2 Accessibility, full package</h3>
-          <p class="meta">Windows &middot; Steam &middot; Includes loader, launcher and installer</p>
-          <p>Start here if you have never installed the mod before. This is the complete package: the accessibility mod, the Reloaded II loader underneath it, the launcher and the installer. This build adds audio description: a narrator describes the story cutscenes, the character endings and every super move. Install steps are below.</p>
-          <p><a href="https://github.com/RealMaulpaul/gigasound-portfolio/releases/download/ij2-v0.7.0/Injustice2-Accessibility-0.7.0.zip">Download Injustice 2 Accessibility 0.7.0 (.zip, 67 MB)</a></p>
+          <h3>Injustice 2 Accessibility 0.8.0</h3>
+          <p class="meta">Windows &middot; Steam &middot; One program installs, updates and starts the game</p>
+          <p>Start here. Unzip the folder anywhere you like and run <strong>Injustice2Access</strong>. It finds your game, installs the mod, and starts the game. Every time you run it after that, it checks for a newer version, shows you what is new, and offers to install it. There is no installer to run as administrator, no registry entry and no command prompt.</p>
+          <p><a href="https://github.com/RealMaulpaul/gigasound-portfolio/releases/download/ij2-v0.8.0/Injustice2-Accessibility-0.8.0.zip">Download Injustice 2 Accessibility 0.8.0 (.zip, 67 MB)</a></p>
           <p>The download is large because it holds the narrator's voice.</p>
         </article>
 
         <article class="work-item">
           <h3>Already have it installed?</h3>
-          <p class="meta">Windows &middot; Steam &middot; No separate update download</p>
-          <p>There is no separate update package. If you have 0.6.0, close the game and run <strong>Check for Updates</strong> from the <code>Injustice 2 Accessibility</code> folder in your Documents. It downloads 0.7.0, checks it and copies it into place, which takes a few minutes because of the size. If you have an older build, download the full package above, unzip it, and run <strong>Check for Updates</strong> inside it.</p>
-          <p>Either way it finds your install and leaves the registry entry and the launcher alone, so you do not need to run the installer again or use administrator rights. After you have run it once it lives in your Documents folder, next to any bug reports you write with <kbd>F11</kbd>, and from then on that is the only thing you need to run to stay up to date.</p>
+          <p class="meta">Windows &middot; Steam &middot; Two ways to update</p>
+          <p>The best way is to download the package above once and run <strong>Injustice2Access</strong>. It updates the mod, removes the old launcher and its registry entry, and from then on keeps you up to date by itself. Windows asks for permission once, to remove that old entry.</p>
+          <p>If you have 0.6.0 or 0.7.0 you can also close the game and run <strong>Check for Updates</strong> from the <code>Injustice 2 Accessibility</code> folder in your Documents. That brings the mod to 0.8.0 and keeps the old launcher working as it was, but it does not give you the new program.</p>
         </article>
 
       </div>
@@ -77,25 +77,36 @@
       <h3>What you need</h3>
       <ul class="links-list" role="list">
         <li>Injustice 2 installed through Steam. The mod does not include the game.</li>
-        <li>The Microsoft <a href="https://dotnet.microsoft.com/download/dotnet/9.0" target="_blank" rel="noopener">.NET 9 Desktop Runtime</a>, 64 bit. Pick the entry called ".NET Desktop Runtime 9.x, Windows x64 Installer". If the game starts but never says "Injustice 2 accessibility loaded", this is almost always the missing piece.</li>
+        <li>The Microsoft <a href="https://dotnet.microsoft.com/download/dotnet/9.0" target="_blank" rel="noopener">.NET 9 Desktop Runtime</a>, 64 bit. Pick the entry called ".NET Desktop Runtime 9.x, Windows x64 Installer". If the game starts but never says "Injustice 2 accessibility loaded", this is almost always the missing piece. Injustice2Access tells you when it is missing and offers to open the download page.</li>
         <li>A screen reader running before you launch the game. NVDA, JAWS and Narrator all work, with SAPI as a fallback. Nothing needs configuring for speech; the mod finds your reader on its own.</li>
       </ul>
 
-      <h3>Installing the full package</h3>
+      <h3>Installing and playing</h3>
       <ol class="steps">
-        <li>Unzip the package somewhere convenient, like your desktop.</li>
-        <li>Open the folder named <code>Retail</code> inside it, select everything in that folder, and copy it.</li>
-        <li>Go to your Injustice 2 install folder, then into <code>Binaries</code>, then <code>Retail</code>. The usual path is <code>C:\Program Files (x86)\Steam\steamapps\common\Injustice2\Binaries\Retail</code>. If you are not sure where the game is, in Steam open Injustice 2, then Properties, then Installed Files, then Browse.</li>
-        <li>Paste everything there, saying yes to replacing files if Windows asks. You are only adding mod files; no game files are overwritten.</li>
-        <li>In that same <code>Retail</code> folder, right click <code>Injustice2_Installer.exe</code> and choose "Run as administrator". Approve the Windows prompt. It will say "Mod installed successfully."</li>
-        <li>Launch Injustice 2 normally from Steam. Within a few seconds of the window appearing you should hear "Injustice 2 accessibility loaded".</li>
+        <li>Unzip the package somewhere you will keep it, like your Documents folder. Do not unzip it into the game folder.</li>
+        <li>Open the unzipped folder, <code>Injustice 2 Accessibility</code>, and run <code>Injustice2Access.exe</code>. Windows may warn that it comes from an unknown publisher the first time; choose More info, then Run anyway.</li>
+        <li>It looks for Injustice 2 on its own, including Steam libraries on other drives. If it cannot find the game, it opens a window where you find and open <code>Injustice2.exe</code>, which is in your Injustice 2 folder, in <code>Binaries</code>, then <code>Retail</code>. In Steam you can reach that folder from Injustice 2, Properties, Installed Files, Browse.</li>
+        <li>It installs the mod, tells you so, and starts the game. Within a few seconds of the window appearing you should hear "Injustice 2 accessibility loaded".</li>
       </ol>
-      <p>Step 5 is required. It writes one Windows registry entry so the game starts through the mod launcher, which is what keeps Steam, achievements and online play working normally.</p>
+      <p>From then on, run Injustice2Access whenever you want to play. If nothing is new it says nothing and simply starts the game. Starting the game from Steam still works; you just will not be told about updates that way.</p>
+      <p>When a newer version is out, a window shows what is new, with three buttons: Update now, Remind me later, and Skip this version. Update now downloads the new version, checks that the download is intact, installs it and starts the game. If anything goes wrong, your current version is left as it was.</p>
+      <p>To install by hand instead, copy everything inside the package's <code>Retail</code> folder into the game's <code>Binaries\Retail</code> folder. Nothing has to be run afterwards.</p>
 
       <h3>Uninstalling</h3>
-      <p>Open a command prompt in the <code>Binaries\Retail</code> folder and run <code>Injustice2_Installer.exe /uninstall</code> as administrator. It will say "Mod uninstalled. The game will now launch without the mod." The game then starts normally, and you can delete the mod files afterwards if you want them gone.</p>
+      <p>Run <code>Uninstall.bat</code>, in the same folder as Injustice2Access. It asks you to confirm, removes the one file the game loads, and the game starts normally with no mod. It then asks whether to delete the rest of the mod files too. By hand, delete <code>dinput8.dll</code> from the game's <code>Binaries\Retail</code> folder. No game files are changed either way.</p>
 
-      <h3>What is new in 0.7.0: audio description</h3>
+      <h3>What is new in 0.8.0: one program, no installer</h3>
+      <ul class="links-list" role="list">
+        <li><strong>One program does everything.</strong> Injustice2Access installs the mod, keeps it up to date, shows you the changelog, and starts the game.</li>
+        <li><strong>No administrator rights, no registry entry, no command prompt.</strong> The mod now starts from a single file in the game folder, <code>dinput8.dll</code>, which the game loads by itself. Earlier versions started the game through a separate launcher and a Windows registry entry; the new program removes that entry for you, asking Windows for permission once.</li>
+        <li><strong>Uninstalling is one click</strong> on <code>Uninstall.bat</code>.</li>
+        <li><strong>I2Hook keeps working.</strong> I2Hook has its own <code>dinput8.dll</code>; a copy of it is kept and put back if you uninstall, and the mod loads <code>I2Hook.asi</code> itself.</li>
+        <li><strong>It finds the game wherever it is,</strong> or lets you point at <code>Injustice2.exe</code> yourself.</li>
+        <li>Bug reports written with <kbd>F11</kbd> include the new loader's log.</li>
+      </ul>
+      <p>How the menus read, and the audio description, are the same as in 0.7.0.</p>
+
+      <h3>What was new in 0.7.0: audio description</h3>
       <p>The mod now describes what happens on screen, in a narrator's voice, in the style of the descriptions Mortal Kombat 1 ships with. It covers:</p>
       <ul class="links-list" role="list">
         <li><strong>Every story cutscene</strong>, every chapter and both endings, plus the opening logos and the Multiverse introduction.</li>
@@ -163,7 +174,7 @@
       <p>The mod keeps one small file, <code>AccessKit.log</code>, which records whether it loaded and what it hooked. That one is always written and stays small. The detailed diagnostic logs are off: they only start when you press F10, and they stop again on a second press or when you close the game. To report a problem you no longer need to collect anything by hand: press F11 and send the zip it writes. If you can, press F10 first and reproduce the problem before pressing F11, since the detailed log makes the report far more useful. If you are coming from an older build, the mod folder probably holds a large <code>AccessKit_dump.log</code> from back when logging ran all the time. Any file in that folder whose name starts with <code>AccessKit_</code> is safe to delete while the game is closed.</p>
 
       <h3>Credits</h3>
-      <p>The original Injustice 2 accessibility mod, the launcher and the installer are by Amethyst. This build extends that work with a lot of additional screen coverage and the audio description. The loader underneath is <a href="https://github.com/Reloaded-Project/Reloaded-II" target="_blank" rel="noopener">Reloaded II</a> by Sewer56, and speech goes through the prism library.</p>
+      <p>The original Injustice 2 accessibility mod is by Amethyst, and every version up to 0.7 started through Amethyst's launcher and installer. This build extends that work with a lot of additional screen coverage and the audio description. The loader underneath is <a href="https://github.com/Reloaded-Project/Reloaded-II" target="_blank" rel="noopener">Reloaded II</a> by Sewer56, and speech goes through the prism library.</p>
     </section>
 
     <section id="mk11" aria-labelledby="mk11-heading">
@@ -293,7 +304,7 @@
       <p class="lede">Screens that say nothing are the useful bug reports, because they are the ones nobody has found yet.</p>
 
       <h3>Injustice 2 logs</h3>
-      <p>The mod writes its logs into its own folder, <code>Binaries\Retail\Reloaded-II\Mods\Injustice2.Accessibility</code>. Detailed logging is off by default; press F10 as soon as the game loads, go and do the thing that reads wrong, then press F11 and send the zip it writes into Documents, in the folder called <code>Injustice 2 Accessibility</code>. If a file named <code>AccessKit.log</code> appears there, the mod loaded and any problem is with speech; if it does not, the mod never started, which usually means the .NET 9 Desktop Runtime is missing or the installer was not run as administrator. Versions before 0.7.0 could also load and then stay silent when the Steam overlay or a recording program was running; 0.7.0 keeps speaking when that happens, so update first if the mod loads but says nothing.</p>
+      <p>The mod writes its logs into its own folder, <code>Binaries\Retail\Reloaded-II\Mods\Injustice2.Accessibility</code>. Detailed logging is off by default; press F10 as soon as the game loads, go and do the thing that reads wrong, then press F11 and send the zip it writes into Documents, in the folder called <code>Injustice 2 Accessibility</code>. If a file named <code>AccessKit.log</code> appears there, the mod loaded and any problem is with speech; if it does not, the mod never started. Look next to <code>Injustice2.exe</code> for a file named <code>AccessKit_loader.log</code>: if that is there, the game loaded the mod's <code>dinput8.dll</code> and the usual cause is a missing .NET 9 Desktop Runtime; if it is not, run Injustice2Access again. Versions before 0.7.0 could also load and then stay silent when the Steam overlay or a recording program was running; 0.7.0 keeps speaking when that happens, so update first if the mod loads but says nothing.</p>
 
       <h3>Mortal Kombat 11 logs</h3>
       <p>There is a log inside your game folder at <code>Reloaded-II\Mods\MK11.Accessibility\MK11AccessKit.log</code>. It is plain text, and it records whether the mod attached and what it hooked. If the mod is silent, the first few lines usually say why. A second log next to it in <code>Binaries\Retail</code>, <code>MK11AccessKit_loader.log</code>, covers the earlier startup stage.</p>

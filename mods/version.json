@@ -8,11 +8,12 @@
                  "notes":  "Audio description: story cutscenes, fatal blows and fatalities, in a narrator\u0027s voice. F5 toggles. Also cutscene subtitles (F3) and a crash fix."
              },
     "ij2":  {
-                "version":  "0.7.0",
-                "released":  "2026-12-11",
-                "url":  "https://github.com/RealMaulpaul/gigasound-portfolio/releases/download/ij2-v0.7.0/Injustice2-Accessibility-0.7.0.zip",
-                "sha256":  "3A7F2005E865D81B3E2D415D4C9A21512093DAD5CCC12462E3DC5E0DC981A152",
-                "size":  70056030,
-                "notes":  "Audio description: story cutscenes, character endings and super moves, in a narrator\u0027s voice. F5 toggles. Also spoken subtitles (F3), clash, controller configuration, and a fix for the mod going silent under the Steam overlay."
+                "version":  "0.8.0",
+                "released":  "2026-12-20",
+                "url":  "https://github.com/RealMaulpaul/gigasound-portfolio/releases/download/ij2-v0.8.0/Injustice2-Accessibility-0.8.0.zip",
+                "sha256":  "441A6C2B2BC85DFF0D1653FA1B00E216BA39B20D839C81745755AFDECD9F857F",
+                "size":  69893711,
+                "notes":  "One program now does everything: run Injustice2Access to install, update and play. No administrator rights, no registry entry, no command prompt.",
+                "changelog":  "One program does everything now. Unzip the folder anywhere and run Injustice2Access. It finds your game, installs the mod, checks for updates, shows you what is new, and then starts the game.\n\nNo installer to run as administrator, no registry entry and no command prompt. The mod now starts from a single file in the game folder, dinput8.dll. Uninstalling is one click on Uninstall.\n\nI2Hook keeps working alongside the mod.\n\nBug reports written with F11 now include the new loader log.\n\nHow the menus read, and the audio description, are the same as in 0.7.0.\n\nIf you are updating with Check for Updates, download the full package from the website once to get the new Injustice2Access program."
             }
 }
